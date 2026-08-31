@@ -1,2 +1,10 @@
 # Reformameuquarto
-Reforma básica coisas que eu havia planejado pra esse ano e como tive curto tempo venho reformando aos poucos, acompanhe o projeto 
+.
+.
+
+​[ ] Adiciona a nova porta.
+​[ ] Pintar as paredes tons claros.
+​[ ] Trocar o piso para um piso moderno.
+​[ ] Adicionar uma nova janela.
+​[ ] Instalar a nova televisão de frente para a cama.
+​[ ] Adicionar um mural dentro do quarto.
